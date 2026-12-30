@@ -8,4 +8,4 @@ trivy.json
 report.md
 __pycache__/
 trivy-*.json
-image-*.md
+/image-*.md
