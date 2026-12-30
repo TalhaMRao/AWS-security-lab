@@ -6,7 +6,7 @@
 - **Why I'm not fixing it:** the user has no password or access keys, so it can't sign in.
 - **What limits the risk:** no credentials exist, its rights are read-only after the fix, and CloudTrail records any change to it.
 - **Owner:** Talha Rao
-- **Approved by:** Talha Rao (it's a lab; at work this would be someone else)
+- **Approved by:** Talha Rao (it's a lab; at work SoD would apply)
 - **Expires:** 30 April 2027
 - **Plan before then:** delete the user, or require MFA if it ever needs to sign in.
 
