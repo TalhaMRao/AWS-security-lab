@@ -14,7 +14,7 @@ I scan it, sort the findings, fix the important ones in code and scan again. Aft
 
 ## Results
 
-These come from running the lab against [moto](https://github.com/getmoto/moto), an AWS emulator. It hasn't been run on a live AWS account. Three runs gave the same numbers.
+The cloud numbers come from running the lab against [moto](https://github.com/getmoto/moto), an AWS emulator. It hasn't been run on a live AWS account. The GitHub pipeline and my separate test runs gave the same numbers.
 
 | Cloud findings | Before | After |
 | --- | --- | --- |
@@ -26,7 +26,22 @@ These come from running the lab against [moto](https://github.com/getmoto/moto),
 
 The total goes up because the fix adds a log bucket, a trail and alerting, and those get checked too. What they add is medium and low. Of the five highs left, two are accepted risks and three are in the 30-day queue.
 
-Full reports: [before](evidence/cloud-before.md), [after](evidence/cloud-after.md). The pipeline repeats this on every push, and also scans the old and fixed container images. Those results are in each run's summary.
+Full reports: [before](evidence/cloud-before.md), [after](evidence/cloud-after.md).
+
+The container images are built and scanned for real by the pipeline:
+
+| Image findings | Before | After |
+| --- | --- | --- |
+| Fix now (P1) | 2 | 0 |
+| Fix this week (P2) | 2 | 0 |
+| Fix within 30 days (P3) | 0 | 3 |
+| Backlog (P4) | 4 | 9 |
+
+The old image has Log4Shell (CVE-2021-44228) and a follow-up bug (CVE-2021-45046), both on the KEV list. Both are gone after the upgrade.
+
+The fixed image has more findings in total, 12 against 8. Alpine 3.18 is out of support, so newer problems in it may not be listed at all. The three P3s still need work.
+
+Full reports: [before](evidence/image-before.md), [after](evidence/image-after.md).
 
 ```mermaid
 flowchart LR
