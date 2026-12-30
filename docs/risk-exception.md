@@ -1,13 +1,13 @@
-# Risk exception
+# Risk exception: no hardware MFA on the lab user
 
-Copy this and fill it in. Then add the same finding to `exceptions.json`.
+- **Finding:** `iam_user_hardware_mfa_enabled` (high)
+- **Resource:** the `seclab-ops` IAM user
+- **What could go wrong:** if the user were later given a password, a stolen password could let someone read the account's configuration.
+- **Why I'm not fixing it:** the user has no password or access keys, so it can't sign in.
+- **What limits the risk:** no credentials exist, its rights are read-only after the fix, and CloudTrail records any change to it.
+- **Owner:** Talha Rao
+- **Approved by:** Talha Rao (it's a lab; at work this would be someone else)
+- **Expires:** 30 April 2027
+- **Plan before then:** delete the user, or require MFA if it ever needs to sign in.
 
-- Finding:
-- Resource:
-- What could go wrong:
-- Why I'm not fixing it yet:
-- What limits the risk for now:
-- Owner:
-- Approved by: (yourself in a lab, someone else at work)
-- Expires:
-- Plan before then:
+The same entry is in [`exceptions.json`](../exceptions.json), which is what the report reads.
