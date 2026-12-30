@@ -2,7 +2,7 @@
 
 # Triage report
 
-Generated 2026-12-29. 49 findings, 0 to fix this week.
+Generated 2026-12-30. 49 findings, 0 to fix this week.
 
 | Priority | Meaning | Open |
 | --- | --- | --- |
@@ -19,5 +19,5 @@ Nothing urgent left.
 
 | Finding | Resource | Reason | Owner | Expires |
 | --- | --- | --- | --- | --- |
-| ec2_networkacl_allow_ingress_any_port | acl-f2b6c949dfec2ab9f | Default network ACL. Security groups do the filtering here | Talha Rao | 2027-04-30 |
-| iam_user_hardware_mfa_enabled | seclab-ops-84a547e2 | This user has no password or keys, so it can't sign in | Talha Rao | 2027-04-30 |
+| ec2_networkacl_allow_ingress_any_port | acl-d56bf1bae86b07e11 | Default network ACL. Security groups do the filtering here | Talha Rao | 2027-04-30 |
+| iam_user_hardware_mfa_enabled | seclab-ops-3362a79c | This user has no password or keys, so it can't sign in | Talha Rao | 2027-04-30 |
