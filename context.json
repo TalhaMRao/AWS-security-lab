@@ -1,0 +1,29 @@
+{
+  "image_internet_facing": true,
+  "check_priorities": {
+    "ec2_securitygroup_allow_ingress_from_internet_to_tcp_port_22": {
+      "priority": "P1",
+      "reason": "SSH is open to anyone"
+    },
+    "s3_bucket_public_access": {
+      "priority": "P1",
+      "reason": "Anyone can read the records"
+    },
+    "iam_user_administrator_access_policy": {
+      "priority": "P2",
+      "reason": "One stolen login gets everything"
+    },
+    "iam_root_mfa_enabled": {
+      "priority": "P1",
+      "reason": "Root can do anything"
+    },
+    "cloudtrail_multi_region_enabled": {
+      "priority": "P2",
+      "reason": "Nothing to investigate with"
+    },
+    "iam_aws_attached_policy_no_administrative_privileges": {
+      "priority": "P2",
+      "reason": "Allow-everything policy in use"
+    }
+  }
+}

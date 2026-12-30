@@ -1,0 +1,21 @@
+[
+  {
+    "id": "iam_root_hardware_mfa_enabled",
+    "reason": "Root uses an authenticator app. Not buying a hardware key for a lab",
+    "owner": "Talha Rao",
+    "expires": "2027-04-30"
+  },
+  {
+    "id": "iam_user_hardware_mfa_enabled",
+    "resource": "seclab-ops",
+    "reason": "This user has no password or keys, so it can't sign in",
+    "owner": "Talha Rao",
+    "expires": "2027-04-30"
+  },
+  {
+    "id": "ec2_networkacl_allow_ingress_any_port",
+    "reason": "Default network ACL. Security groups do the filtering here",
+    "owner": "Talha Rao",
+    "expires": "2027-04-30"
+  }
+]
