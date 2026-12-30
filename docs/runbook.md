@@ -10,7 +10,7 @@ Treat it as high if the security group is attached to something, medium if not.
 3. Check what's behind the group:
    `aws ec2 describe-network-interfaces --filters Name=group-id,Values=<group-id>`
 4. Close it:
-   `aws ec2 revoke-security-group-ingress --group-id <group-id> --protocol tcp --port 22 --cidr 0.0.0.0/0`
+   `aws ec2 revoke-security-group-ingress --group-id <group-id> --protocol tcp --port <port> --cidr 0.0.0.0/0`
 5. If something was attached, go through its logs for logins while the port was open. If you don't recognize whoever made the change, disable their credentials.
 6. Write down what happened, when, why, and how to stop a repeat.
 
