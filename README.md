@@ -1,5 +1,7 @@
 # AWS security lab
 
+[![security](https://github.com/TalhaMRao/AWS-security-lab/actions/workflows/security.yml/badge.svg)](https://github.com/TalhaMRao/AWS-security-lab/actions)
+
 This is a small AWS setup that I break on purpose and then fix. It's all Terraform. The data is fake and there are no servers, so it costs next to nothing to run.
 
 What's wrong with it at the start:
@@ -72,7 +74,7 @@ The pipeline needs no AWS account. It starts the emulator, applies the broken se
 To try it on real AWS, use CloudShell in a personal account:
 
 ```bash
-git clone <this repository> && cd aws-security-lab
+git clone https://github.com/TalhaMRao/AWS-security-lab && cd AWS-security-lab
 source scripts/setup-cloudshell.sh
 terraform -chdir=infra init
 terraform -chdir=infra apply                      # broken version
