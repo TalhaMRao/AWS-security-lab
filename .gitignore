@@ -1,0 +1,11 @@
+# state, raw scans and anything with my email
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+output/
+trivy.json
+report.md
+__pycache__/
+trivy-*.json
+image-*.md
